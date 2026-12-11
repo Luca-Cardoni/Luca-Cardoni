@@ -1,14 +1,15 @@
 <h1 align="center">Hi 👋🏻, I'm Luca Cardoni</h1>
-<h3 align="center">Data Analyst</h3>
+<h3 align="center">Official Statistician</h3>
 
-I am an aspiring **Data Analyst** with a background foundations in applied statistical methods, including data **collection**, **interpretation**, **analysis** and **management**, with a particular focus on supporting decision-making in complex contexts.  
-  I aspire to contribute to projects that use data to address **global challenges** with positive social and environmental impact, related to **climate change**, **environmental sustainability**, and humanitarian issues such as **food insecurity** and **conflicts**.  
-  In my free time, I focus on personal well- being and **physical activity**; I also enjoy being in contact with **nature** to recharge both mind and body, maintaining high levels of **energy** and **concentration**.  
+I am a Master's student in **Statistical Methods and Applications** (**Official Statistics** curriculum – **EMOS**) at Sapienza University of Rome, with a strong interest in statistical methods, data analysis and data management.
+I aspire to contribute to projects that use data to address **global challenges** with positive social and environmental impact, related to **climate change**, **environmental sustainability**, and humanitarian issues such as **food insecurity** and **conflicts**. 
 
----  
-- 🎓 Bachelor's student in [Statistics for Management, at Sapienza University of Rome](http://bit.ly/4hqWTgL)
+---
+- 🎓 Master's student in [Statistical Methods and Applications (Official Statistics curriculum – EMOS), at Sapienza University of Rome](https://corsidilaurea.uniroma1.it/en/course/33517).
 
-- 📊 Specializing in **Data Analysis**
+- 🎓 BSc in [Statistics for Management, at Sapienza University of Rome](https://corsidilaurea.uniroma1.it/en/course/33507)
+
+- 📊 Specializing in **Official Statistics**
 
 - 📫 Reach me by email: **luca.cardoni.l@gmail.com**
 
