@@ -2,6 +2,7 @@
 <h3 align="center">Aspiring Official Statistician</h3>
 
 I am a Master's student in **Statistical Methods and Applications** (**Official Statistics** curriculum – **EMOS**) at Sapienza University of Rome, with a strong interest in statistical methods, data analysis and data management.
+
 I aspire to contribute to projects that use data to address **global challenges** with positive social and environmental impact, related to **climate change**, **environmental sustainability**, and humanitarian issues such as **food insecurity** and **conflicts**. 
 
 ---
