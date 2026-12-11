@@ -7,7 +7,7 @@ I aspire to contribute to projects that use data to address **global challenges*
 ---
 - 🎓 Master's student in [Statistical Methods and Applications (Official Statistics curriculum – EMOS), at Sapienza University of Rome](https://corsidilaurea.uniroma1.it/en/course/33517).
 - 🎓 BSc in [Statistics for Management, at Sapienza University of Rome](https://corsidilaurea.uniroma1.it/en/course/33507)
-  - 📚 Bachelor's thesis: *The conflict in Sudan: Network Analysis of the interactions between the actors involved* (ACLED data, R, Gephi)
+  - 📚 Bachelor's thesis= *The conflict in Sudan: Network Analysis of the interactions between the actors involved* (ACLED data, R, Gephi)
 - 📫 Reach me by email: **luca.cardoni.l@gmail.com**
 - 📄 View my [CV](http://bit.ly/3WXU2m0)
 
