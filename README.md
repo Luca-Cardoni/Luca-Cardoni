@@ -10,7 +10,7 @@ I aspire to contribute to projects that use data to address **global challenges*
 - 🎓 BSc in [Statistics for Management](https://corsidilaurea.uniroma1.it/en/course/33507), at Sapienza University of Rome
   - 📚 Bachelor's thesis "*The conflict in Sudan: Network Analysis of the interactions between the actors involved*"
 - 📫 Reach me by email: **luca.cardoni.l@gmail.com**
-- 📄 View my [CV](https://github.com/Luca-Cardoni/Luca-Cardoni/blob/main/Luca_Cardoni_CV.pdf)
+- 📄 View my [CV]((https://github.com/Luca-Cardoni/Luca-Cardoni/blob/main/LC_CV_EN.pdf))
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
